@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Shaleenta Group</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/svg/logo.webp">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+
+    <script src="assets/js/components.js"></script>
+
+    <section class="py-24 bg-white">
+
+        <div class="max-w-[1250px] mx-auto px-4">
+
+            <!-- Heading -->
+
+            <div class="text-center max-w-[850px] mx-auto mb-10">
+
+                <h2 class="text-xl md:text-4xl font-bold text-[#08142f] mt-5">
+                    Project Gallery
+                </h2>
+
+                <p class="text-gray-600 text-lg leading-[34px] ">
+                    Take a visual tour of our premium developments and upcoming projects.
+                </p>
+
+            </div>
+
+            <!-- Masonry Gallery -->
+
+            <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+
+                <!-- Image -->
+
+                <div class="break-inside-avoid overflow-hidden rounded-[24px] shadow-lg group cursor-pointer">
+
+                    <img onclick="openImage(this.src)"
+                        src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" alt="gallery">
+
+                </div>
+
+                <!-- Image -->
+
+                <div class="break-inside-avoid overflow-hidden rounded-[24px] shadow-lg group cursor-pointer">
+
+                    <img onclick="openImage(this.src)"
+                        src="https://images.unsplash.com/photo-1595843102703-96f6a6580cd1?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" alt="gallery">
+
+                </div>
+
+                <!-- Image -->
+
+                <div class="break-inside-avoid overflow-hidden rounded-[24px] shadow-lg group cursor-pointer">
+
+                    <img onclick="openImage(this.src)"
+                        src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" alt="gallery">
+
+                </div>
+
+                <!-- Image -->
+
+                <div class="break-inside-avoid overflow-hidden rounded-[24px] shadow-lg group cursor-pointer">
+
+                    <img onclick="openImage(this.src)"
+                        src="https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" alt="gallery">
+
+                </div>
+
+                <!-- Image -->
+
+                <div class="break-inside-avoid overflow-hidden rounded-[24px] shadow-lg group cursor-pointer">
+
+                    <img onclick="openImage(this.src)"
+                        src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" alt="gallery">
+
+                </div>
+
+                <!-- Image -->
+
+                <div class="break-inside-avoid overflow-hidden rounded-[24px] shadow-lg group cursor-pointer">
+
+                    <img onclick="openImage(this.src)"
+                        src="https://images.unsplash.com/photo-1765062166398-2ee2b6cbbbf1?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" alt="gallery">
+
+                </div>
+
+                <!-- Image -->
+
+                <div class="break-inside-avoid overflow-hidden rounded-[24px] shadow-lg group cursor-pointer">
+
+                    <img onclick="openImage(this.src)"
+                        src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" alt="gallery">
+
+                </div>
+
+                <!-- Image -->
+
+                <div class="break-inside-avoid overflow-hidden rounded-[24px] shadow-lg group cursor-pointer">
+
+                    <img onclick="openImage(this.src)"
+                        src="https://images.unsplash.com/photo-1694521787162-5373b598945c?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" alt="gallery">
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Image Popup -->
+
+    <div id="imagePopup"
+        class="fixed inset-0 bg-black/70 backdrop-blur-sm z-[9999] hidden items-center justify-center p-4">
+
+        <!-- Popup Box -->
+
+        <div class="bg-white w-full max-w-[900px] rounded-[20px] overflow-hidden shadow-2xl relative animate-popup">
+
+            <!-- Header -->
+
+            <div class="flex items-center justify-between px-8 py-5 border-b border-gray-200">
+
+                <h3 class="text-xl font-bold text-[#08142f]">
+                    Image View
+                </h3>
+
+                <button onclick="closeImage()" class="text-gray-400 hover:text-black transition text-3xl">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Image -->
+
+            <div class="p-8">
+
+                <img id="popupImg" src="" class="w-full max-h-[75vh] object-contain rounded-xl">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+<script>
+    function openImage(src) {
+        document.getElementById("imagePopup").classList.remove("hidden");
+        document.getElementById("imagePopup").classList.add("flex");
+        document.getElementById("popupImg").src = src;
+        document.body.style.overflow = "hidden";
+    }
+    function closeImage() {
+        document.getElementById("imagePopup").classList.add("hidden");
+        document.getElementById("imagePopup").classList.remove("flex");
+        document.body.style.overflow = "auto";
+    }
+</script>
+
+</html>
