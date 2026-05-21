@@ -22,6 +22,12 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 
     <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 </head>
 
 <body>
@@ -38,7 +44,8 @@
 
                 <div class="w-[60px] h-[3px] bg-[#d97706] mx-auto mb-8 rounded-full"></div>
 
-                <h2 class="text-4xl md:text-6xl font-bold text-[#08142f] leading-tight">
+                <h2 data-aos="fade-up" data-aos-duration="1200"
+                    class="text-4xl md:text-6xl font-bold text-[#08142f] leading-tight">
 
                     Building Trust,
 
@@ -61,16 +68,17 @@
 
                 <!-- Left Image -->
 
-                <div class="relative">
+                <div class="relative overflow-hidden rounded-[30px]" data-aos="flip-left" data-aos-duration="1800"
+                    data-aos-easing="ease-out-cubic">
 
                     <img src="assets/images/ourstory.jpg"
-                        class="rounded-[30px] w-full h-[650px] object-cover shadow-2xl" alt="about">
+                        class="rounded-[30px] w-full h-[650px] object-cover shadow-2xl transition-all duration-[2500ms] hover:scale-110"
+                        alt="about">
 
-                    <!-- <div class="absolute -bottom-0 left-0 w-[120px] h-[5px] bg-[#d97706] rounded-full">
+                    <!-- Overlay Glow -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 hover:opacity-100 transition-all duration-1000">
                     </div>
-
-                    <div class="absolute -top-0 right-10 w-[120px] h-[5px] bg-[#d97706] rounded-full">
-                    </div> -->
 
                 </div>
 
@@ -210,8 +218,7 @@
         <div class="max-w-[1350px] mx-auto px-4">
 
             <!-- Heading -->
-
-            <div class="text-center max-w-[700px] mx-auto">
+            <div class="text-center max-w-[700px] mx-auto" data-aos="fade-up" data-aos-duration="1400">
 
                 <h2 class="text-xl md:text-4xl font-bold text-[#08142f]">
                     Our Mission & Vision
@@ -225,16 +232,14 @@
             </div>
 
             <!-- Cards -->
-
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
 
                 <!-- Mission -->
-
-                <div
-                    class="bg-white rounded-[28px] shadow-xl border border-gray-100 p-10 text-center hover:-translate-y-2 transition duration-300">
+                <div data-aos="fade-right" data-aos-duration="1600"
+                    class="group bg-white rounded-[28px] shadow-xl border border-gray-100 p-10 text-center hover:-translate-y-3 hover:shadow-2xl transition-all duration-700">
 
                     <div
-                        class="w-16 h-16 mx-auto rounded-2xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center">
+                        class="w-16 h-16 mx-auto rounded-2xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center transition-all duration-700 group-hover:rotate-12 group-hover:scale-110">
 
                         <i class="fa-solid fa-bullseye text-white text-xl"></i>
 
@@ -253,12 +258,11 @@
                 </div>
 
                 <!-- Vision -->
-
-                <div
-                    class="bg-white rounded-[28px] shadow-xl border border-gray-100 p-10 text-center hover:-translate-y-2 transition duration-300">
+                <div data-aos="fade-left" data-aos-duration="1600"
+                    class="group bg-white rounded-[28px] shadow-xl border border-gray-100 p-10 text-center hover:-translate-y-3 hover:shadow-2xl transition-all duration-700">
 
                     <div
-                        class="w-16 h-16 mx-auto rounded-2xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center">
+                        class="w-16 h-16 mx-auto rounded-2xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center transition-all duration-700 group-hover:-rotate-12 group-hover:scale-110">
 
                         <i class="fa-regular fa-eye text-white text-xl"></i>
 
@@ -289,8 +293,7 @@
         <div class="max-w-[1350px] mx-auto px-4">
 
             <!-- Heading -->
-
-            <div class="text-center max-w-[700px] mx-auto">
+            <div class="text-center max-w-[700px] mx-auto" data-aos="fade-up" data-aos-duration="1400">
 
                 <h2 class="text-xl md:text-4xl font-bold text-[#08142f]">
                     Our Core Values
@@ -304,16 +307,14 @@
             </div>
 
             <!-- Values Grid -->
-
-            <div class="grid grid-cols-1 sm:grid-cols-2  lg:grid-cols-5 gap-6 mt-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mt-16">
 
                 <!-- Card -->
-
-                <div
-                    class="bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-2 transition duration-300">
+                <div data-aos="zoom-in-up" data-aos-delay="100" data-aos-duration="1200"
+                    class="group bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-3 hover:shadow-2xl transition-all duration-500">
 
                     <div
-                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center">
+                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center transition-all duration-500 group-hover:rotate-6 group-hover:scale-110">
 
                         <i class="fa-solid fa-shield text-white"></i>
 
@@ -330,12 +331,11 @@
                 </div>
 
                 <!-- Card -->
-
-                <div
-                    class="bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-2 transition duration-300">
+                <div data-aos="zoom-in-up" data-aos-delay="200" data-aos-duration="1200"
+                    class="group bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-3 hover:shadow-2xl transition-all duration-500">
 
                     <div
-                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center">
+                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center transition-all duration-500 group-hover:rotate-6 group-hover:scale-110">
 
                         <i class="fa-solid fa-award text-white"></i>
 
@@ -352,12 +352,11 @@
                 </div>
 
                 <!-- Card -->
-
-                <div
-                    class="bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-2 transition duration-300">
+                <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="1200"
+                    class="group bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-3 hover:shadow-2xl transition-all duration-500">
 
                     <div
-                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center">
+                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center transition-all duration-500 group-hover:rotate-6 group-hover:scale-110">
 
                         <i class="fa-solid fa-handshake text-white"></i>
 
@@ -374,12 +373,11 @@
                 </div>
 
                 <!-- Card -->
-
-                <div
-                    class="bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-2 transition duration-300">
+                <div data-aos="zoom-in-up" data-aos-delay="400" data-aos-duration="1200"
+                    class="group bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-3 hover:shadow-2xl transition-all duration-500">
 
                     <div
-                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center">
+                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center transition-all duration-500 group-hover:rotate-6 group-hover:scale-110">
 
                         <i class="fa-solid fa-layer-group text-white"></i>
 
@@ -396,12 +394,11 @@
                 </div>
 
                 <!-- Card -->
-
-                <div
-                    class="bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-2 transition duration-300">
+                <div data-aos="zoom-in-up" data-aos-delay="500" data-aos-duration="1200"
+                    class="group bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#d97706] hover:-translate-y-3 hover:shadow-2xl transition-all duration-500">
 
                     <div
-                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center">
+                        class="w-12 h-12 rounded-xl bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center transition-all duration-500 group-hover:rotate-6 group-hover:scale-110">
 
                         <i class="fa-solid fa-users text-white"></i>
 
@@ -695,5 +692,11 @@
 
 
 </body>
+<script>
+    AOS.init({
+        once: true,
+        offset: 120
+    });
+</script>
 
 </html>

@@ -20,6 +20,11 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
 
     <link rel="stylesheet" href="./assets/css/style.css">
 </head>
@@ -48,16 +53,17 @@
 
             <div class="max-w-[900px] pt-24">
 
-                <h1 class="text-white text-5xl md:text-7xl leading-tight font-bold">
+                <h1 class="text-white text-5xl md:text-7xl leading-tight font-bold overflow-hidden">
 
-                    Building Surat's Future
+                    <span class="inline-block animate__animated animate__fadeInUp">
+                        Building Surat's Future
+                    </span>
 
-                    <span class="block text-[#f6a400]">
+                    <span class="block text-[#f6a400] animate__animated animate__fadeInUp animate__delay-1s">
                         Business Landmarks
                     </span>
 
                 </h1>
-
                 <p class="text-gray-200 mt-8 text-lg md:text-xl leading-relaxed max-w-[750px] mx-auto">
 
                     Premium commercial spaces designed for growth,
@@ -97,7 +103,7 @@
 
         <div class="max-w-[1250px] mx-auto">
 
-            <div class="text-center">
+            <div class="text-center" data-aos="fade-up" data-aos-duration="1000">
 
                 <p class="text-amber-600 font-bold uppercase tracking-widest mb-3">
                     What We Do
@@ -109,11 +115,11 @@
 
             </div>
 
-            <div class="grid grid-cols-1  sm:grid-cols-2 lg:grid-cols-5 gap-6 mt-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mt-16">
 
                 <!-- Card -->
-
-                <div class="service-card bg-white rounded-2xl shadow-lg p-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000"
+                    class="service-card bg-white rounded-2xl shadow-lg p-8 text-center transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl">
 
                     <div
                         class="w-16 h-16 rounded-full bg-gradient-to-br from-[#f59e0b] via-[#d97706] to-[#b45309] flex items-center justify-center mx-auto">
@@ -129,8 +135,8 @@
                 </div>
 
                 <!-- Card -->
-
-                <div class="service-card bg-white rounded-2xl shadow-lg p-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000"
+                    class="service-card bg-white rounded-2xl shadow-lg p-8 text-center transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl">
 
                     <div
                         class="w-16 h-16 rounded-full bg-gradient-to-br from-[#f59e0b] via-[#d97706] to-[#b45309] flex items-center justify-center mx-auto">
@@ -146,8 +152,8 @@
                 </div>
 
                 <!-- Card -->
-
-                <div class="service-card bg-white rounded-2xl shadow-lg p-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000"
+                    class="service-card bg-white rounded-2xl shadow-lg p-8 text-center transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl">
 
                     <div
                         class="w-16 h-16 rounded-full bg-gradient-to-br from-[#f59e0b] via-[#d97706] to-[#b45309] flex items-center justify-center mx-auto">
@@ -163,8 +169,8 @@
                 </div>
 
                 <!-- Card -->
-
-                <div class="service-card bg-white rounded-2xl shadow-lg p-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000"
+                    class="service-card bg-white rounded-2xl shadow-lg p-8 text-center transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl">
 
                     <div
                         class="w-16 h-16 rounded-full bg-gradient-to-br from-[#f59e0b] via-[#d97706] to-[#b45309] flex items-center justify-center mx-auto">
@@ -180,8 +186,8 @@
                 </div>
 
                 <!-- Card -->
-
-                <div class="service-card bg-white rounded-2xl shadow-lg p-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"
+                    class="service-card bg-white rounded-2xl shadow-lg p-8 text-center transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl">
 
                     <div
                         class="w-16 h-16 rounded-full bg-gradient-to-br from-[#f59e0b] via-[#d97706] to-[#b45309] flex items-center justify-center mx-auto">
@@ -208,7 +214,7 @@
 
         <div class="max-w-[1250px] mx-auto">
 
-            <div class="text-center">
+            <div class="text-center ">
 
                 <p class="text-amber-600 font-bold uppercase tracking-widest mb-3">
                     Why Choose Us
@@ -327,21 +333,26 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
 
                 <!-- Blog -->
-
                 <div onclick="openBlogPopup(
-    'https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=1200&auto=format&fit=crop',
-    'Commercial Real Estate Trends 2026',
-    'Jan 15, 2026',
-    'Shaleenta Team',
-    'The commercial real estate landscape is evolving rapidly. With hybrid work models becoming permanent, businesses are seeking flexible, tech-enabled spaces. Smart buildings with IoT integration, sustainable construction, and prime locations near transport hubs are in high demand.'
-)" class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden">
+'https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=1200&auto=format&fit=crop',
+'Commercial Real Estate Trends 2026',
+'Jan 15, 2026',
+'Shaleenta Team',
+'The commercial real estate landscape is evolving rapidly. With hybrid work models becoming permanent, businesses are seeking flexible, tech-enabled spaces. Smart buildings with IoT integration, sustainable construction, and prime locations near transport hubs are in high demand.'
+)" class="group blog-card bg-white rounded-2xl shadow-lg overflow-hidden transition-all duration-700 hover:-translate-y-4 hover:shadow-2xl animate__animated animate__fadeInUp">
 
-                    <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=1200&auto=format&fit=crop"
-                        class="w-full h-[260px] object-cover" alt="">
+                    <div class="overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=1200&auto=format&fit=crop"
+                            class="w-full h-[260px] object-cover transition-all duration-700 group-hover:scale-110"
+                            alt="">
+
+                    </div>
 
                     <div class="p-6">
 
-                        <h3 class="text-xl font-bold text-[#08142f] leading-snug">
+                        <h3
+                            class="text-xl font-bold text-[#08142f] leading-snug transition-all duration-300 group-hover:text-[#d97706]">
                             Commercial Real Estate Trends 2026
                         </h3>
 
@@ -349,11 +360,13 @@
                             Discover the emerging trends shaping commercial real estate in 2026
                         </p>
 
-                        <a href="#" class="mt-5 inline-flex items-center gap-3 text-[#d97706] font-semibold text-lg">
+                        <a href="#"
+                            class="mt-5 inline-flex items-center gap-3 text-[#d97706] font-semibold text-lg transition-all duration-300 group-hover:gap-5">
 
                             Read Article
 
-                            <i class="fa-solid fa-arrow-right"></i>
+                            <i
+                                class="fa-solid fa-arrow-right transition-all duration-300 group-hover:translate-x-1"></i>
 
                         </a>
 
@@ -362,21 +375,26 @@
                 </div>
 
                 <!-- Blog -->
-
                 <div onclick="openBlogPopup(
-    'https://images.unsplash.com/photo-1518065896235-a4c93e088e7a?q=80&w=1170&auto=format&fit=crop',
-    '   How Location Impacts ROI',
-    'Jan 18, 2026',
-    'Shaleenta Team',
-    'The commercial real estate landscape is evolving rapidly. With hybrid work models becoming permanent, businesses are seeking flexible, tech-enabled spaces. Smart buildings with IoT integration, sustainable construction, and prime locations near transport hubs are in high demand.'
-)" class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden">
+'https://images.unsplash.com/photo-1518065896235-a4c93e088e7a?q=80&w=1170&auto=format&fit=crop',
+'How Location Impacts ROI',
+'Jan 18, 2026',
+'Shaleenta Team',
+'The commercial real estate landscape is evolving rapidly. With hybrid work models becoming permanent, businesses are seeking flexible, tech-enabled spaces. Smart buildings with IoT integration, sustainable construction, and prime locations near transport hubs are in high demand.'
+)" class="group blog-card bg-white rounded-2xl shadow-lg overflow-hidden transition-all duration-700 hover:-translate-y-4 hover:shadow-2xl animate__animated animate__fadeInUp animate__delay-1s">
 
-                    <img src="https://images.unsplash.com/photo-1518065896235-a4c93e088e7a?q=80&w=1170&auto=format&fit=crop"
-                        class="w-full h-[260px] object-cover" alt="">
+                    <div class="overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1518065896235-a4c93e088e7a?q=80&w=1170&auto=format&fit=crop"
+                            class="w-full h-[260px] object-cover transition-all duration-700 group-hover:scale-110"
+                            alt="">
+
+                    </div>
 
                     <div class="p-6">
 
-                        <h3 class="text-xl font-bold text-[#08142f] leading-snug">
+                        <h3
+                            class="text-xl font-bold text-[#08142f] leading-snug transition-all duration-300 group-hover:text-[#d97706]">
                             How Location Impacts ROI
                         </h3>
 
@@ -384,11 +402,13 @@
                             Understanding the critical role of location in commercial property investment
                         </p>
 
-                        <a href="#" class="mt-5 inline-flex items-center gap-3 text-[#d97706] font-semibold text-lg">
+                        <a href="#"
+                            class="mt-5 inline-flex items-center gap-3 text-[#d97706] font-semibold text-lg transition-all duration-300 group-hover:gap-5">
 
                             Read Article
 
-                            <i class="fa-solid fa-arrow-right"></i>
+                            <i
+                                class="fa-solid fa-arrow-right transition-all duration-300 group-hover:translate-x-1"></i>
 
                         </a>
 
@@ -397,21 +417,26 @@
                 </div>
 
                 <!-- Blog -->
-
                 <div onclick="openBlogPopup(
-    'https://images.unsplash.com/photo-1581092335331-5e00ac65e934?q=80&w=1170&auto=format&fit=crop',
-    'Designing for Visibility & Footfall',
-    'Jan 25, 2026',
-    'Shaleenta Team',
-    'The commercial real estate landscape is evolving rapidly. With hybrid work models becoming permanent, businesses are seeking flexible, tech-enabled spaces. Smart buildings with IoT integration, sustainable construction, and prime locations near transport hubs are in high demand.'
-)" class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden">
+'https://images.unsplash.com/photo-1581092335331-5e00ac65e934?q=80&w=1170&auto=format&fit=crop',
+'Designing for Visibility & Footfall',
+'Jan 25, 2026',
+'Shaleenta Team',
+'The commercial real estate landscape is evolving rapidly. With hybrid work models becoming permanent, businesses are seeking flexible, tech-enabled spaces. Smart buildings with IoT integration, sustainable construction, and prime locations near transport hubs are in high demand.'
+)" class="group blog-card bg-white rounded-2xl shadow-lg overflow-hidden transition-all duration-700 hover:-translate-y-4 hover:shadow-2xl animate__animated animate__fadeInUp animate__delay-2s">
 
-                    <img src="https://images.unsplash.com/photo-1581092335331-5e00ac65e934?q=80&w=1170&auto=format&fit=crop"
-                        class="w-full h-[260px] object-cover" alt="">
+                    <div class="overflow-hidden">
+
+                        <img src="https://images.unsplash.com/photo-1581092335331-5e00ac65e934?q=80&w=1170&auto=format&fit=crop"
+                            class="w-full h-[260px] object-cover transition-all duration-700 group-hover:scale-110"
+                            alt="">
+
+                    </div>
 
                     <div class="p-6">
 
-                        <h3 class="text-xl font-bold text-[#08142f] leading-snug">
+                        <h3
+                            class="text-xl font-bold text-[#08142f] leading-snug transition-all duration-300 group-hover:text-[#d97706]">
                             Designing for Visibility & Footfall
                         </h3>
 
@@ -419,13 +444,16 @@
                             Architectural strategies that maximize business visibility and customer engagement
                         </p>
 
-                        <a href="#" class="mt-5 inline-flex items-center gap-3 text-[#d97706] font-semibold text-lg">
+                        <a href="#"
+                            class="mt-5 inline-flex items-center gap-3 text-[#d97706] font-semibold text-lg transition-all duration-300 group-hover:gap-5">
 
                             Read Article
 
-                            <i class="fa-solid fa-arrow-right"></i>
+                            <i
+                                class="fa-solid fa-arrow-right transition-all duration-300 group-hover:translate-x-1"></i>
 
                         </a>
+
                     </div>
 
                 </div>
@@ -547,7 +575,7 @@
 
 
             <div class="mt-16 relative rounded-[30px] overflow-hidden shadow-2xl h-[520px]">
-                <img src="assets/images/abc.jpeg" class="w-full h-full object-cover" alt="">
+                <img src="assets/images/abc.jpeg" class="w-full h-full object-cover " alt="">
 
                 <div class="absolute inset-0 bg-black/50 flex items-center justify-center text-center">
 
@@ -588,8 +616,7 @@
         <div class="container-box grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 
             <!-- Image -->
-
-            <div class="relative">
+            <div class="relative animate-[bounce_6s_ease-in-out_infinite]">
 
                 <img src="https://images.unsplash.com/photo-1758518730384-be3d205838e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
                     class="rounded-[30px] w-full shadow-2xl" alt="">
@@ -931,6 +958,14 @@
         document.getElementById("blogPopup").classList.remove("flex");
         document.body.style.overflow = "auto";
     }
+</script>
+
+
+<script>
+    AOS.init({
+        once: true,
+        offset: 120
+    });
 </script>
 
 </html>

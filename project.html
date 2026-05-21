@@ -22,6 +22,12 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 
     <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 </head>
 
 <body>
@@ -34,8 +40,7 @@
         <div class="max-w-[1250px] mx-auto px-4">
 
             <!-- Heading -->
-
-            <div class="text-center mb-14">
+            <div class="text-center mb-14" data-aos="fade-down" data-aos-duration="1200">
 
                 <h2 class="text-4xl md:text-5xl font-bold text-[#08142f]">
 
@@ -54,28 +59,25 @@
             </div>
 
             <!-- Project Card -->
-
-            <div onclick="window.location.href='project-detail.html'"
-                class="bg-white rounded-[30px] overflow-hidden shadow-xl max-w-[900px] mx-auto">
+            <div data-aos="zoom-in-up" data-aos-duration="1400" onclick="window.location.href='project-detail.html'"
+                class="group bg-white rounded-[30px] overflow-hidden shadow-xl max-w-[900px] mx-auto transition-all duration-700 hover:-translate-y-3 hover:shadow-[0_25px_80px_rgba(0,0,0,0.18)]">
 
                 <!-- Image Section -->
-
                 <div class="relative h-[520px] md:h-[650px] overflow-hidden">
 
-                    <img src="assets/images/abc.jpeg" class="w-full h-full object-cover" alt="project">
+                    <img src="assets/images/abc.jpeg"
+                        class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                        alt="project">
 
                     <!-- Overlay -->
-
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent">
-
                     </div>
 
                     <!-- Tag -->
-
-                    <div class="absolute top-6 left-6">
+                    <div class="absolute top-6 left-6" data-aos="fade-right" data-aos-delay="300">
 
                         <span
-                            class="bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] text-black text-sm font-semibold px-5 py-3 rounded-full">
+                            class="bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] text-black text-sm font-semibold px-5 py-3 rounded-full shadow-lg">
 
                             Premium Commercial
 
@@ -84,16 +86,17 @@
                     </div>
 
                     <!-- Content -->
-
                     <div class="absolute bottom-8 left-8 right-8 text-white">
 
-                        <h2 class="text-3xl md:text-5xl font-bold leading-tight">
+                        <h2 class="text-3xl md:text-5xl font-bold leading-tight" data-aos="fade-up"
+                            data-aos-delay="200">
 
                             ABC - Astron Business Centre
 
                         </h2>
 
-                        <div class="flex items-center gap-3 mt-5 text-white/90 text-base md:text-lg">
+                        <div class="flex items-center gap-3 mt-5 text-white/90 text-base md:text-lg" data-aos="fade-up"
+                            data-aos-delay="400">
 
                             <i class="fa-solid fa-location-dot text-[#f6a400]"></i>
 
@@ -103,12 +106,14 @@
 
                         </div>
 
-                        <button onclick="window.location.href='/project-detail.html'"
-                            class="mt-7 inline-flex items-center gap-3 text-[#f6a400] cursor-poniter text-xl font-semibold">
+                        <button onclick="window.location.href='/project-detail.html'" data-aos="fade-up"
+                            data-aos-delay="600"
+                            class="mt-7 inline-flex items-center gap-3 text-[#f6a400] cursor-pointer text-xl font-semibold transition-all duration-500 hover:gap-5">
 
                             Explore Project
 
-                            <i class="fa-solid fa-arrow-right"></i>
+                            <i
+                                class="fa-solid fa-arrow-right transition-all duration-500 group-hover:translate-x-2"></i>
 
                         </button>
 
@@ -117,16 +122,15 @@
                 </div>
 
                 <!-- Bottom Stats -->
-
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-6 px-6 md:px-10 py-8 bg-white">
 
                     <!-- Item -->
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
 
-                    <div class="text-center">
+                        <div
+                            class="w-12 h-12 mx-auto rounded-full bg-[#f6a400]/10 flex items-center justify-center transition-all duration-500 hover:scale-110 hover:bg-[#f6a400]">
 
-                        <div class="w-12 h-12 mx-auto rounded-full bg-[#f6a400]/10 flex items-center justify-center">
-
-                            <i class="fa-solid fa-building text-[#d97706]"></i>
+                            <i class="fa-solid fa-building text-[#d97706] hover:text-white"></i>
 
                         </div>
 
@@ -141,12 +145,12 @@
                     </div>
 
                     <!-- Item -->
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="250">
 
-                    <div class="text-center">
+                        <div
+                            class="w-12 h-12 mx-auto rounded-full bg-[#f6a400]/10 flex items-center justify-center transition-all duration-500 hover:scale-110 hover:bg-[#f6a400]">
 
-                        <div class="w-12 h-12 mx-auto rounded-full bg-[#f6a400]/10 flex items-center justify-center">
-
-                            <i class="fa-solid fa-arrow-trend-up text-[#d97706]"></i>
+                            <i class="fa-solid fa-arrow-trend-up text-[#d97706] hover:text-white"></i>
 
                         </div>
 
@@ -161,12 +165,12 @@
                     </div>
 
                     <!-- Item -->
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="400">
 
-                    <div class="text-center">
+                        <div
+                            class="w-12 h-12 mx-auto rounded-full bg-[#f6a400]/10 flex items-center justify-center transition-all duration-500 hover:scale-110 hover:bg-[#f6a400]">
 
-                        <div class="w-12 h-12 mx-auto rounded-full bg-[#f6a400]/10 flex items-center justify-center">
-
-                            <i class="fa-regular fa-map text-[#d97706]"></i>
+                            <i class="fa-regular fa-map text-[#d97706] hover:text-white"></i>
 
                         </div>
 
@@ -181,12 +185,12 @@
                     </div>
 
                     <!-- Item -->
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="550">
 
-                    <div class="text-center">
+                        <div
+                            class="w-12 h-12 mx-auto rounded-full bg-[#f6a400]/10 flex items-center justify-center transition-all duration-500 hover:scale-110 hover:bg-[#f6a400]">
 
-                        <div class="w-12 h-12 mx-auto rounded-full bg-[#f6a400]/10 flex items-center justify-center">
-
-                            <i class="fa-regular fa-clock text-[#d97706]"></i>
+                            <i class="fa-regular fa-clock text-[#d97706] hover:text-white"></i>
 
                         </div>
 
@@ -210,5 +214,12 @@
 
 
 </body>
+
+<script>
+    AOS.init({
+        once: true,
+        offset: 120
+    });
+</script>
 
 </html>

@@ -22,6 +22,12 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 
     <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 </head>
 
 <body>
@@ -35,10 +41,12 @@
     <section class="relative overflow-hidden bg-[#08142f] pt-[80px]">
 
         <!-- HERO IMAGE -->
-        <div class="relative h-[520px] sm:h-[600px] lg:h-[680px] overflow-hidden">
+        <div class="relative h-[520px] sm:h-[600px] lg:h-[680px] overflow-hidden" data-aFs="zoom-out"
+            data-aos-duration="2500" data-aos-easing="ease-out-cubic">
 
             <!-- IMAGE -->
-            <img src="assets/images/g3.jpg" alt="project" class="absolute inset-0 w-full h-full object-cover">
+            <img src="assets/images/g3.jpg" alt="project"
+                class="absolute inset-0 w-full h-full object-cover scale-[1.15] transition-all duration-[3000ms]">
 
             <!-- OVERLAY -->
             <div
@@ -51,7 +59,7 @@
                 <div class="max-w-[700px] w-full">
 
                     <!-- BACK BUTTON -->
-                    <a href="project.html"
+                    <a href="project.html" data-aos="fade-right" data-aos-delay="200" data-aos-duration="1400"
                         class="inline-flex items-center gap-3 bg-[#0c1d45] border border-white/10 text-white px-5 sm:px-7 h-[52px] sm:h-[50px] rounded-full text-[15px] sm:text-[18px] font-medium shadow-lg">
 
                         <i class="fa-solid fa-arrow-left text-[14px] sm:text-[16px]"></i>
@@ -61,7 +69,7 @@
                     </a>
 
                     <!-- TAG -->
-                    <div class="mt-8 sm:mt-12">
+                    <div class="mt-8 sm:mt-12" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1400">
 
                         <span
                             class="inline-flex items-center h-[36px] sm:h-[40px] px-5 sm:px-7 rounded-full bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] text-black font-bold text-[14px] sm:text-[18px] shadow-xl">
@@ -73,7 +81,7 @@
                     </div>
 
                     <!-- TITLE -->
-                    <h1
+                    <h1 data-aos="fade-up" data-aos-delay="600" data-aos-duration="1600"
                         class="font-bold leading-[1] tracking-[-1px] mt-6 sm:mt-8 text-white text-[42px] sm:text-[60px] md:text-[75px] lg:text-[60px]">
 
                         ABC - Astron
@@ -88,7 +96,8 @@
                     </h1>
 
                     <!-- LOCATION -->
-                    <div class="flex items-start gap-3 sm:gap-4 mt-6 sm:mt-8">
+                    <div class="flex items-start gap-3 sm:gap-4 mt-6 sm:mt-8" data-aos="fade-up" data-aos-delay="800"
+                        data-aos-duration="1800">
 
                         <i class="fa-solid fa-location-dot text-[#f6a400] text-[18px] sm:text-[24px] mt-1"></i>
 
@@ -100,11 +109,12 @@
                     </div>
 
                     <!-- BUTTONS -->
-                    <div class="flex flex-wrap gap-4 mt-8 sm:mt-10">
+                    <div class="flex flex-wrap gap-4 mt-8 sm:mt-10" data-aos="fade-up" data-aos-delay="1000"
+                        data-aos-duration="2000">
 
                         <!-- BTN -->
                         <button
-                            class="h-[58px] sm:h-[70px] px-6 sm:px-9 rounded-[18px] bg-[linear-gradient(135deg,#f7b733_0%,#f59e0b_35%,#d97706_70%,#b45309_100%)] text-black font-bold text-[15px] sm:text-[20px] inline-flex items-center gap-3 sm:gap-4 shadow-2xl">
+                            class="h-[58px] sm:h-[70px] px-6 sm:px-9 rounded-[18px] bg-[linear-gradient(135deg,#f7b733_0%,#f59e0b_35%,#d97706_70%,#b45309_100%)] text-black font-bold text-[15px] sm:text-[20px] inline-flex items-center gap-3 sm:gap-4 shadow-2xl transition-all duration-500 hover:scale-105">
 
                             <i class="fa-solid fa-download text-[16px] sm:text-[20px]"></i>
 
@@ -114,7 +124,7 @@
 
                         <!-- BTN -->
                         <button
-                            class="h-[58px] sm:h-[70px] px-6 sm:px-9 rounded-[18px] border border-white/20 bg-white/10 backdrop-blur-md text-white font-bold text-[15px] sm:text-[20px] inline-flex items-center gap-3 sm:gap-4">
+                            class="h-[58px] sm:h-[70px] px-6 sm:px-9 rounded-[18px] border border-white/20 bg-white/10 backdrop-blur-md text-white font-bold text-[15px] sm:text-[20px] inline-flex items-center gap-3 sm:gap-4 transition-all duration-500 hover:bg-white hover:text-[#08142f]">
 
                             <i class="fa-solid fa-phone text-[16px] sm:text-[20px]"></i>
 
@@ -130,132 +140,7 @@
 
         </div>
 
-        <!-- WHITE STATS -->
-        <div class="bg-[#f7f7f7] py-6 sm:py-8 border-t border-[#e5e7eb]">
-
-            <div class="max-w-[1400px] mx-auto px-5 md:px-8">
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-
-                    <!-- ITEM -->
-                    <div
-                        class="bg-white border border-[#e8edf5] rounded-[20px] h-[100px] sm:h-[115px] px-5 sm:px-7 flex items-center gap-4 sm:gap-5 shadow-sm">
-
-                        <div
-                            class="w-[40px] h-[40px] sm:w-[50px] sm:h-[50px] rounded-[10px] bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center shrink-0">
-
-                            <i class="fa-solid fa-building text-black text-[22px] sm:text-[26px]"></i>
-
-                        </div>
-
-                        <div>
-
-                            <h3 class="text-[30px] sm:text-[25px] leading-none font-bold text-[#08142f]">
-                                G+12 Floors
-                            </h3>
-
-                            <p class="text-[#7a8599] text-[8px] sm:text-[13px] font-semibold mt-1 uppercase">
-                                Premium Structure
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                    <!-- ITEM -->
-                    <div
-                        class="bg-white border border-[#e8edf5] rounded-[20px] h-[100px] sm:h-[115px] px-5 sm:px-7 flex items-center gap-4 sm:gap-5 shadow-sm">
-
-                        <div
-                            class="w-[40px] h-[40px] sm:w-[50px] sm:h-[50px] rounded-[10px] bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center shrink-0">
-
-                            <i class="fa-solid fa-arrow-trend-up text-black text-[22px] sm:text-[26px]"></i>
-
-                        </div>
-
-                        <div>
-
-                            <h3 class="text-[30px] sm:text-[25px] leading-none font-bold text-[#08142f]">
-                                155+ Units
-                            </h3>
-
-                            <p class="text-[#7a8599] text-[8px] sm:text-[13px] font-semibold mt-1 uppercase">
-                                High Demand
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                    <!-- ITEM -->
-                    <div
-                        class="bg-white border border-[#e8edf5] rounded-[20px] h-[100px] sm:h-[115px] px-5 sm:px-7 flex items-center gap-4 sm:gap-5 shadow-sm">
-
-                        <div
-                            class="w-[40px] h-[40px] sm:w-[50px] sm:h-[50px] rounded-[10px] bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center shrink-0">
-
-                            <i class="fa-regular fa-map text-black text-[22px] sm:text-[26px]"></i>
-
-                        </div>
-
-                        <div>
-
-                            <h3 class="text-[30px] sm:text-[25px] leading-none font-bold text-[#08142f]">
-                                60K Sq. Ft
-                            </h3>
-
-                            <p class="text-[#7a8599] text-[8px] sm:text-[13px] font-semibold mt-1 uppercase">
-                                Total Area
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                    <!-- ITEM -->
-                    <div
-                        class="bg-white border border-[#e8edf5] rounded-[20px] h-[100px] sm:h-[115px] px-5 sm:px-7 flex items-center gap-4 sm:gap-5 shadow-sm">
-
-                        <div
-                            class="w-[40px] h-[40px] sm:w-[50px] sm:h-[50px] rounded-[10px] bg-[linear-gradient(135deg,_#f59e0b_0%,_#d97706_50%,_#b45309_100%)] flex items-center justify-center shrink-0">
-
-                            <i class="fa-regular fa-clock text-black text-[22px] sm:text-[26px]"></i>
-
-                        </div>
-
-                        <div>
-
-                            <h3 class="text-[30px] sm:text-[25px] leading-none font-bold text-[#08142f]">
-                                2027
-                            </h3>
-
-                            <p class="text-[#7a8599] text-[8px] sm:text-[13px] font-semibold mt-1 uppercase">
-                                Possession
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
     </section>
-
-
-
-
-
-
-
-
-
 
 
     <!-- MAIN SECTION -->
@@ -663,7 +548,7 @@
                             <div class="gallery-item relative overflow-hidden rounded-2xl cursor-pointer">
 
                                 <img src="assets/images/abc.jpeg"
-                                    class="h-[180px] md:h-[230px] object-cover w-full transition duration-500"
+                                    class="h-[180px] md:h-[230px] object-cover w-full transition duration-500 "
                                     alt="gallery">
 
                                 <!-- HOVER -->
@@ -954,6 +839,13 @@
             popup.classList.add("hidden");
             popup.classList.remove("flex");
         }
+    });
+</script>
+
+<script>
+    AOS.init({
+        once: true,
+        offset: 100
     });
 </script>
 
