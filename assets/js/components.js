@@ -149,7 +149,7 @@
             <div>
                 <h3 class="text-2xl font-bold">Quick Links</h3>
                 <ul class="space-y-4 mt-6 text-gray-300">
-                    <li onclick="window.location.href='project.html'" class="cursor-pointer">Astron Business Centre</li>
+                    <li onclick="window.location.href='project.html'" class="cursor-pointer">Astron Business Center</li>
                     <li onclick="window.location.href='about.html'" class="cursor-pointer">About Us</li>
                     <li onclick="window.location.href='invest.html'" class="cursor-pointer">Investment Guide</li>
                     <li onclick="window.location.href='gallery.html'" class="cursor-pointer">Gallery</li>
@@ -159,7 +159,8 @@
             <div>
                 <h3 class="text-2xl font-bold">Contact</h3>
                 <ul class="space-y-4 mt-6 text-gray-300">
-                    <li> <a href="https://maps.google.com/?q=300+FT.+Outer+Ring+Road,+BH.+Sagvadi,+Sarthana+Jakat+Naka." target="_blank" class="text-gray-300 hover:text-white transition">300 FT. Outer Ring Road, BH. Sagvadi, Sarthana Jakat Naka.</a></li>
+                    <li> <a href="https://maps.app.goo.gl/DrqLW4tWuZpXJaeeA?g_st=com.google.maps.preview.copy" target="_blank" class="text-gray-300 hover:text-white transition">Astron Business Center - ABC
+ 300 FT. Outer Ring Road, BH. Sagvadi, Sarthana Jakat Naka.</a></li>
                     <li> <a href="tel:+919054542143" class="text-gray-300 hover:text-white transition">+91 90545 42143</a></li>
                     <li> <a href="mailto:shaleentabuildcon92@gmail.com" class="text-gray-300 hover:text-white transition">shaleentabuildcon92@gmail.com</a></li>
                 </ul>
