@@ -157,7 +157,7 @@
                 <ul class="space-y-4 mt-6 text-gray-300">
                     <li>300 FT. Outer Ring Road, BH. Sagvadi, Sarthana Jakat Naka.</li>
                     <li>+91 90545 42143</li>
-                    <li>shaleentabuildcon@gmail.com</li>
+                    <li>shaleentabuildcon92@gmail.com</li>
                 </ul>
             </div>
 
