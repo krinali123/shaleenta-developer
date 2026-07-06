@@ -102,12 +102,16 @@
 
                 <!-- Right Buttons -->
                 <div class="flex items-center gap-3">
+                 <a href="tel:+919054542143">
                     <button class="hidden md:flex items-center justify-center w-10 h-10 rounded-md border border-white/20 text-white">
                         <i class="fa-solid fa-phone"></i>
                     </button>
-                    <button class="hidden md:flex items-center justify-center w-10 h-10 rounded-md border border-white/20 text-white">
-                        <i class="fa-regular fa-envelope"></i>
-                    </button>
+                    </a>
+                    <a href="mailto:shaleentabuildcon92@gmail.com">
+                        <button class="hidden md:flex items-center justify-center w-10 h-10 rounded-md border border-white/20 text-white">
+                            <i class="fa-regular fa-envelope"></i>
+                        </button>
+                    </a>
                     <a href="contact.html"
                         class="hidden md:inline-flex main-btn px-6 py-3 ml-3 rounded-md text-md font-extrabold">
                         Enquiry Now
@@ -155,9 +159,9 @@
             <div>
                 <h3 class="text-2xl font-bold">Contact</h3>
                 <ul class="space-y-4 mt-6 text-gray-300">
-                    <li>300 FT. Outer Ring Road, BH. Sagvadi, Sarthana Jakat Naka.</li>
-                    <li>+91 90545 42143</li>
-                    <li>shaleentabuildcon92@gmail.com</li>
+                    <li> <a href="https://maps.google.com/?q=300+FT.+Outer+Ring+Road,+BH.+Sagvadi,+Sarthana+Jakat+Naka." target="_blank" class="text-gray-300 hover:text-white transition">300 FT. Outer Ring Road, BH. Sagvadi, Sarthana Jakat Naka.</a></li>
+                    <li> <a href="tel:+919054542143" class="text-gray-300 hover:text-white transition">+91 90545 42143</a></li>
+                    <li> <a href="mailto:shaleentabuildcon92@gmail.com" class="text-gray-300 hover:text-white transition">shaleentabuildcon92@gmail.com</a></li>
                 </ul>
             </div>
 
